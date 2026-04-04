@@ -1,0 +1,53 @@
+{
+  "pluginAlias": "BeWave",
+  "pluginType": "platform",
+  "singular": true,
+  "headerDisplay": "BeWave TCP Plugin",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "host": {
+        "title": "IP Address",
+        "type": "string",
+        "placeholder": "192.168.1.100"
+      },
+      "devices": {
+        "type": "array",
+        "title": "Devices",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "title": "ID",
+              "type": "number"
+            },
+            "name": {
+              "title": "Name",
+              "type": "string"
+            },
+            "listenPort": {
+              "title": "Listen Port",
+              "type": "number",
+              "default": 5000
+            },
+            "commandOn": {
+              "title": "Command (Trigger)",
+              "type": "string",
+              "placeholder": "trigger_zone_1"
+            },
+            "onMessage": {
+              "title": "On Message",
+              "type": "string",
+              "placeholder": "switch_on_1"
+            },
+            "offMessage": {
+              "title": "Off Message",
+              "type": "string",
+              "placeholder": "switch_off_1"
+            }
+          }
+        }
+      }
+    }
+  }
+}

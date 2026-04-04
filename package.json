@@ -1,0 +1,60 @@
+{
+  "name": "homebridge-bewave",
+  "version": "1.0.6",
+  "description": "Homebridge plugin to control Be Wave virtual devices via TCP triggers",
+  "displayName": "Be Wave",
+  "main": "dist/index.js",
+  "homepage": "https://github.com/jouw-gebruikersnaam/homebridge-bewave",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jouw-gebruikersnaam/homebridge-bewave.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jouw-gebruikersnaam/homebridge-bewave/issues"
+  },
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "homekit",
+    "bewave",
+    "be wave",
+    "tcp",
+    "automation",
+    "satel",
+    "security",
+    "alarm",
+    "smart home"
+  ],
+  "engines": {
+    "homebridge": ">=1.6.0",
+    "node": ">=18.0.0"
+  },
+  "author": "Richard Robert <R.Robert@Osec.nl>",
+  "license": "MIT",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "config.schema.json",
+    "icon.png"
+  ],
+  "peerDependencies": {
+    "homebridge": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "homebridge": {
+    "platforms": [
+      {
+        "name": "Be Wave",
+        "platform": "BeWave"
+      }
+    ]
+  }
+}
